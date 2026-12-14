@@ -1,0 +1,36 @@
+{
+  "model_name": "Random Forest",
+  "accuracy": 0.9386,
+  "features": {
+    "mean radius": {
+      "min": 6.981,
+      "max": 28.11,
+      "mean": 14.127291739894552
+    },
+    "mean texture": {
+      "min": 9.71,
+      "max": 39.28,
+      "mean": 19.289648506151142
+    },
+    "mean perimeter": {
+      "min": 43.79,
+      "max": 188.5,
+      "mean": 91.96903339191564
+    },
+    "mean area": {
+      "min": 143.5,
+      "max": 2501.0,
+      "mean": 654.8891036906855
+    },
+    "mean smoothness": {
+      "min": 0.05263,
+      "max": 0.1634,
+      "mean": 0.0963602811950791
+    },
+    "mean concavity": {
+      "min": 0.0,
+      "max": 0.4268,
+      "mean": 0.0887993158172232
+    }
+  }
+}
